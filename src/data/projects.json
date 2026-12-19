@@ -1,0 +1,50 @@
+[
+  {
+    "name": "SUB/WAVE",
+    "kind": "Live radio platform",
+    "line": "One broadcast for every listener, hosted by an AI DJ and a shared request queue.",
+    "stack": "TypeScript, Next.js, Liquidsoap",
+    "image": "/projects/subwave-dashboard.webp",
+    "live": "https://nightshift-radio-orpin.vercel.app"
+  },
+  {
+    "name": "UNNATI",
+    "kind": "Farmer finance platform",
+    "line": "Bilingual tools that give farmers, buyers and banks one trusted record.",
+    "stack": "Django REST, Next.js, PostgreSQL",
+    "image": "/projects/unnati.png",
+    "live": "https://unnati-farmer-platform.vercel.app"
+  },
+  {
+    "name": "Clear Writing",
+    "kind": "AI writing studio",
+    "line": "Rewrites rough drafts into clear messages while keeping the writer's own voice.",
+    "stack": "Django, React, Gemini",
+    "image": "/projects/clearwriting.png",
+    "live": "https://clear-writing-studio.onrender.com"
+  },
+  {
+    "name": "Waymark",
+    "kind": "Goal planning",
+    "line": "Turns a five-year ambition into the next concrete week of work.",
+    "stack": "Next.js, TypeScript",
+    "image": "/projects/waymark.png",
+    "live": "https://waymark-goal-planner.vercel.app"
+  },
+  {
+    "name": "Catalog Quality Lab",
+    "kind": "Data quality workbench",
+    "line": "Profiles a messy catalog, flags every bad record and shows the receipt for each fix.",
+    "stack": "Python, data pipelines",
+    "image": "/projects/catalog.png",
+    "live": "https://catalog-quality-lab.vercel.app"
+  },
+  {
+    "name": "Signal Room",
+    "kind": "Real-time audio",
+    "line": "Tests a live audio path end to end, from microphone to listener, in the browser.",
+    "stack": "WebRTC, TypeScript",
+    "image": "/projects/signalroom.png",
+    "live": "https://real-audio-streaming.vercel.app"
+  }
+]
