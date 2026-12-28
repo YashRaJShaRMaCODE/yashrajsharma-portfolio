@@ -1,11 +1,11 @@
 [
   {
-    "name": "SUB/WAVE",
-    "kind": "Live radio platform",
-    "line": "One broadcast for every listener, hosted by an AI DJ and a shared request queue.",
-    "stack": "TypeScript, Next.js, Liquidsoap",
-    "image": "/projects/subwave-dashboard.webp",
-    "live": "https://nightshift-radio-orpin.vercel.app"
+    "name": "Aether",
+    "kind": "AI workspace",
+    "line": "Chat with many AI models in one place. When one runs out of quota, the next one answers.",
+    "stack": "Next.js, TypeScript, Supabase",
+    "image": "/projects/aether.webp",
+    "live": "https://aether-yrs.vercel.app"
   },
   {
     "name": "UNNATI",
@@ -43,7 +43,7 @@
     "name": "Signal Room",
     "kind": "Real-time audio",
     "line": "Tests a live audio path end to end, from microphone to listener, in the browser.",
-    "stack": "WebRTC, TypeScript",
+    "stack": "WebSocket, TypeScript",
     "image": "/projects/signalroom.webp",
     "live": "https://real-audio-streaming.vercel.app"
   }
