@@ -25,6 +25,14 @@ function Plate({ p, i, total, progress }: { p: Project; i: number; total: number
     enters ? ["inset(22% 10% 0% 10% round 18px)", "inset(0% 0% 0% 0% round 18px)"] : ["inset(0% 0% 0% 0% round 18px)", "inset(0% 0% 0% 0% round 18px)"],
   );
 
+  // Pinned plates overlap, so a link reached by keyboard can sit behind a later plate: bring its own plate forward.
+  function showPlate(e: React.FocusEvent<HTMLAnchorElement>) {
+    const plate = e.currentTarget.closest<HTMLElement>(".plate");
+    const stack = plate?.parentElement;
+    if (!stack || !e.currentTarget.matches(":focus-visible") || getComputedStyle(plate).position !== "sticky") return;
+    window.scrollTo({ top: stack.getBoundingClientRect().top + window.scrollY + i * plate.offsetHeight, behavior: "instant" });
+  }
+
   return (
     <div className="plate">
       <motion.article className="plate-inner" style={{ scale }}>
@@ -36,7 +44,7 @@ function Plate({ p, i, total, progress }: { p: Project; i: number; total: number
           <h3>{p.name}</h3>
           <p>{p.line}</p>
           {p.live && (
-            <a className="plate-link" href={p.live} rel="noreferrer" target="_blank">
+            <a aria-label={`Visit live: ${p.name}`} className="plate-link" href={p.live} onFocus={showPlate} rel="noreferrer" target="_blank">
               Visit live <ArrowUpRight aria-hidden="true" size={16} strokeWidth={1.25} />
             </a>
           )}

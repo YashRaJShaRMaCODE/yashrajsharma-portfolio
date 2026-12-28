@@ -30,7 +30,7 @@ const description = "Software, built to order. Yash Raj Sharma designs and engin
 
 export const metadata: Metadata = {
   metadataBase: siteUrl,
-  title: "Yash Raj Sharma | Software, built to order",
+  title: "Yash Raj Sharma, product engineer | Software, built to order",
   description,
   alternates: { canonical: "/" },
   robots: { index: true, follow: true },
@@ -38,15 +38,13 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: "Yash Raj Sharma",
-    title: "Yash Raj Sharma | Software, built to order",
+    title: "Yash Raj Sharma, product engineer | Software, built to order",
     description,
-    images: [{ url: "/projects/subwave-dashboard.webp", alt: "SUB/WAVE, a live radio platform built by Yash Raj Sharma" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yash Raj Sharma | Software, built to order",
+    title: "Yash Raj Sharma, product engineer | Software, built to order",
     description,
-    images: ["/projects/subwave-dashboard.webp"],
   },
   keywords: ["Yash Raj Sharma", "product engineer", "full-stack developer", "applied AI", "Django", "Next.js", "TypeScript", "Python"],
 };

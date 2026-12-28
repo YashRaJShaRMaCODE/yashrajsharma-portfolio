@@ -20,7 +20,7 @@ export default function Hero() {
   return (
     <section aria-label="Introduction" className="hero" id="main-content" ref={ref} tabIndex={-1}>
       <motion.div className="hero-chrome" style={{ y, opacity: fade }}>
-        <LiquidChrome amplitude={0.28} color="#c9cfdc" detail={5} exposure={0.95} frequencyX={2.6} frequencyY={2.2} roughness={0.22} speed={0.16} />
+        <LiquidChrome amplitude={0.28} color="#c9cfdc" detail={5} exposure={0.95} frequencyX={2.6} frequencyY={2.2} roughness={0.22} speed={reduce ? 0 : 0.16} />
       </motion.div>
       <div className="hero-veil" />
 
@@ -31,7 +31,7 @@ export default function Hero() {
           ))}
         </h1>
         <div className="hero-side">
-          <p className="hero-tag">Software, built to order. Engineered with the patience of a coachbuilder.</p>
+          <p className="hero-tag"><span className="hero-role">Product engineer</span> Software, built to order. Engineered with the patience of a coachbuilder.</p>
           <Magnetic className="hero-cta" strength={0.45}>
             <a className="orb" href="#commission">
               <span>Commission</span>

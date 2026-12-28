@@ -59,7 +59,7 @@ export default function Home() {
         <nav aria-label="Main">
           <a href="#work">Work</a>
           <a href="#bespoke">Bespoke</a>
-          <a href="#commission">Commission</a>
+          <a href="#commission">Contact</a>
         </nav>
       </header>
 
