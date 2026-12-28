@@ -59,7 +59,6 @@ export function Featured({ projects }: { projects: Project[] }) {
 /** Index of all work. On hover, a print of the project follows the cursor across the list. */
 export function Index({ projects }: { projects: Project[] }) {
   const [active, setActive] = useState<number | null>(null);
-  const reduce = useReducedMotion();
   const listRef = useRef<HTMLUListElement>(null);
   const mx = useMotionValue(0);
   const my = useMotionValue(0);
@@ -85,24 +84,22 @@ export function Index({ projects }: { projects: Project[] }) {
           </a>
         </li>
       ))}
-      {!reduce && (
-        <motion.div aria-hidden="true" className="index-float" style={{ x, y }}>
-          <AnimatePresence>
-            {active !== null && (
-              <motion.div
-                animate={{ clipPath: "inset(0% 0% 0% 0%)", scale: 1 }}
-                className="index-print"
-                exit={{ clipPath: "inset(50% 50% 50% 50%)", scale: 0.9 }}
-                initial={{ clipPath: "inset(50% 50% 50% 50%)", scale: 0.9 }}
-                key={active}
-                transition={{ duration: 0.55, ease }}
-              >
-                <Image alt="" fill sizes="420px" src={projects[active].image} />
-              </motion.div>
-            )}
-          </AnimatePresence>
-        </motion.div>
-      )}
+      <motion.div aria-hidden="true" className="index-float" style={{ x, y }}>
+        <AnimatePresence>
+          {active !== null && (
+            <motion.div
+              animate={{ clipPath: "inset(0% 0% 0% 0%)", scale: 1 }}
+              className="index-print"
+              exit={{ clipPath: "inset(50% 50% 50% 50%)", scale: 0.9 }}
+              initial={{ clipPath: "inset(50% 50% 50% 50%)", scale: 0.9 }}
+              key={active}
+              transition={{ duration: 0.55, ease }}
+            >
+              <Image alt="" fill sizes="420px" src={projects[active].image} />
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </motion.div>
     </ul>
   );
 }

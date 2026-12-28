@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { Lines, Magnetic, ease } from "./motion";
+import { Magnetic } from "./motion";
 
 // The chrome is decorative and heavy: load it on the client only, after first paint.
 const LiquidChrome = dynamic(() => import("./vendor/LiquidChrome"), { ssr: false });
@@ -24,32 +24,21 @@ export default function Hero() {
       </motion.div>
       <div className="hero-veil" />
 
-      <motion.p
-        animate={{ opacity: 1, y: 0 }}
-        className="hero-tag"
-        initial={reduce ? false : { opacity: 0, y: 12 }}
-        transition={{ duration: 1.1, delay: 2.5, ease }}
-      >
-        Software, built to order.
-        <br />
-        Engineered with the patience of a coachbuilder.
-      </motion.p>
-
       <div className="hero-foot">
-        <Lines as="h1" className="hero-name" delay={2.15} lines={["Yash Raj", "Sharma"]} onLoad />
-        <motion.div
-          animate={{ opacity: 1, scale: 1 }}
-          className="hero-cta"
-          initial={reduce ? false : { opacity: 0, scale: 0.6 }}
-          transition={{ duration: 1.2, delay: 2.7, ease }}
-        >
-          <Magnetic strength={0.45}>
+        <h1 aria-label="Yash Raj Sharma" className="hero-name">
+          {["Yash Raj", "Sharma"].map((line) => (
+            <span aria-hidden="true" className="mask" key={line}><span className="mask-inner">{line}</span></span>
+          ))}
+        </h1>
+        <div className="hero-side">
+          <p className="hero-tag">Software, built to order. Engineered with the patience of a coachbuilder.</p>
+          <Magnetic className="hero-cta" strength={0.45}>
             <a className="orb" href="#commission">
               <span>Commission</span>
               <ArrowUpRight aria-hidden="true" size={18} strokeWidth={1.25} />
             </a>
           </Magnetic>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

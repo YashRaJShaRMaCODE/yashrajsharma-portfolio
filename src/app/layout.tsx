@@ -53,10 +53,17 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = { themeColor: "#0b0c0e", colorScheme: "dark" };
 
+// The opening plays once per visit. Runs before first paint, so a return visit never sees the curtain.
+const introScript = `try{if(sessionStorage.getItem("yrs-intro"))document.documentElement.classList.add("intro-seen");sessionStorage.setItem("yrs-intro","1")}catch(e){}`;
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
-      <body className={`${geist.variable} ${geistMono.variable} ${archivo.variable}`}>{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${geist.variable} ${geistMono.variable} ${archivo.variable}`}>
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
+        <noscript><style>{`.mask-inner,.reveal,.manifesto-text span{opacity:1!important;transform:none!important}`}</style></noscript>
+        {children}
+      </body>
     </html>
   );
 }
