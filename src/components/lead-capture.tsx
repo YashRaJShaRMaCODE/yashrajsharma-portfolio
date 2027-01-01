@@ -60,9 +60,8 @@ export default function LeadCapture() {
   }
 
   return (
-    <section className="lead-capture" aria-labelledby="lead-capture-title">
+    <section className="lead-capture wrap" aria-labelledby="lead-capture-title">
       <div>
-        <p className="eyebrow">Occasional notes</p>
         <h2 id="lead-capture-title">Useful product work, in your inbox.</h2>
         <p>Get occasional notes about shipped projects and practical product engineering. No spam; unsubscribe anytime.</p>
       </div>
@@ -71,13 +70,13 @@ export default function LeadCapture() {
         <input id="lead-capture-email" name="email" type="email" autoComplete="email" maxLength={254} placeholder="you@example.com" required />
         <label className="lead-consent"><input name="consent" type="checkbox" required />I agree to receive occasional updates.</label>
         <div className="lead-honeypot" aria-hidden="true"><label htmlFor="lead-capture-website">Leave empty</label><input id="lead-capture-website" name="website" tabIndex={-1} autoComplete="off" /></div>
-        <button type="submit" disabled={submitting}>{submitting ? "Joining…" : "Get updates"}</button>
+        <button className="btn" type="submit" disabled={submitting}>{submitting ? "Joining…" : "Get updates"}</button>
         <p className="lead-status" role="status" aria-live="polite">{status}</p>
       </form>
       <div className="lead-recommendations" aria-live="polite">
         <label><input type="checkbox" onChange={requestRecommendations} />Show me relevant products too. No email content or browsing activity is shared.</label>
         {recommendationStatus && <p>{recommendationStatus}</p>}
-        {recommendations.length > 0 && <><h3>Our other products</h3><ul>{recommendations.map((item) => <li key={item.id}><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name}</a><span> — {item.reason}</span></li>)}</ul></>}
+        {recommendations.length > 0 && <><h3>Our other products</h3><ul>{recommendations.map((item) => <li key={item.id}><a href={item.url} target="_blank" rel="noopener noreferrer">{item.name}</a><span>: {item.reason}</span></li>)}</ul></>}
       </div>
     </section>
   );
