@@ -1,50 +1,239 @@
 [
   {
+    "slug": "aether",
     "name": "Aether",
     "kind": "AI workspace",
     "line": "Chat with many AI models in one place. When one runs out of quota, the next one answers.",
-    "stack": "Next.js, TypeScript, Supabase",
-    "image": "/projects/aether.webp",
-    "live": "https://aether-yrs.vercel.app"
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Supabase"
+    ],
+    "image": "aether",
+    "live": "https://aether-yrs.vercel.app",
+    "paint": "#8a6f3f",
+    "paintName": "Switchboard brass",
+    "ground": "#c9ccca",
+    "wall": "#e3e5e2",
+    "shape": {
+      "nose": 0.5,
+      "roof": -0.2,
+      "tail": -0.3,
+      "hips": 0.2
+    },
+    "turn": -0.72,
+    "about": "AI services stop answering when a quota runs out, usually in the middle of a thought. Aether puts many models behind one page and one key, and hands your question to the next model when the first cannot take it.",
+    "look": [
+      [
+        "The switchboard",
+        "The front page is an old telephone exchange, because that is what the product is: someone connecting your call to a free line."
+      ],
+      [
+        "The night shift",
+        "There is a small game where you connect the calls yourself, as the lines get busier."
+      ],
+      [
+        "One key for developers",
+        "The same routing works from code, with one address and one key."
+      ]
+    ],
+    "note": "Accounts are by invitation. The public pages are open to everyone."
   },
   {
+    "slug": "unnati",
     "name": "UNNATI",
     "kind": "Farmer finance platform",
     "line": "Bilingual tools that give farmers, buyers and banks one trusted record.",
-    "stack": "Django REST, Next.js, PostgreSQL",
-    "image": "/projects/unnati.webp",
-    "live": "https://unnati-farmer-platform.vercel.app"
+    "stack": [
+      "Django REST",
+      "Next.js",
+      "PostgreSQL"
+    ],
+    "image": "unnati",
+    "live": "https://unnati-farmer-platform.vercel.app",
+    "paint": "#2f5b40",
+    "paintName": "Field green",
+    "ground": "#c5d0c2",
+    "wall": "#e0e8dc",
+    "shape": {
+      "nose": -0.5,
+      "roof": 0.8,
+      "tail": 0.2,
+      "hips": 0.4
+    },
+    "turn": 0.85,
+    "about": "A farm's history is scattered across papers, memory and other people's registers. UNNATI keeps land, crops and sales together, so a farmer can show one clear record to a buyer or a lender.",
+    "look": [
+      [
+        "Two languages, one switch",
+        "English and Hindi sit one tap apart, and the change applies to the page you are on."
+      ],
+      [
+        "A trust record you can read",
+        "The details behind a score are listed, so it can be questioned and corrected."
+      ],
+      [
+        "Honest finance screens",
+        "Estimates are marked as demos, and the page says a score is guidance and not a bank decision."
+      ]
+    ],
+    "note": "Demo estimates only. Nothing here is a loan offer."
   },
   {
+    "slug": "clear-writing",
     "name": "Clear Writing",
     "kind": "AI writing studio",
     "line": "Rewrites rough drafts into clear messages while keeping the writer's own voice.",
-    "stack": "Django, React, Gemini",
-    "image": "/projects/clearwriting.webp",
-    "live": "https://clear-writing-studio.onrender.com"
+    "stack": [
+      "Django",
+      "React",
+      "Gemini"
+    ],
+    "image": "clearwriting",
+    "live": "https://clear-writing-studio.onrender.com",
+    "paint": "#33558d",
+    "paintName": "Ink blue",
+    "ground": "#c3ccd8",
+    "wall": "#dfe5ed",
+    "shape": {
+      "nose": 0,
+      "roof": -0.7,
+      "tail": 0.8,
+      "hips": -0.3
+    },
+    "turn": -0.5,
+    "about": "Most writing tools make everyone sound the same. This one rewrites or shortens a draft in the tone you pick, then sets it beside the original so you decide what stays.",
+    "look": [
+      [
+        "Side by side",
+        "The new draft never replaces yours. Both stay on screen for you to compare."
+      ],
+      [
+        "Five drafts at once",
+        "Paste several messages and work through them together."
+      ],
+      [
+        "You say when it is sent",
+        "A draft goes to the AI model only after you confirm, and you choose how long it is kept in your tab."
+      ]
+    ],
+    "note": "It runs on a free server, so the first visit can take a minute to wake up."
   },
   {
+    "slug": "waymark",
     "name": "Waymark",
     "kind": "Goal planning",
     "line": "Turns a five-year ambition into the next concrete week of work.",
-    "stack": "Next.js, TypeScript",
-    "image": "/projects/waymark.webp",
-    "live": "https://waymark-goal-planner.vercel.app"
+    "stack": [
+      "Next.js",
+      "TypeScript"
+    ],
+    "image": "waymark",
+    "live": "https://waymark-goal-planner.vercel.app",
+    "paint": "#9a5238",
+    "paintName": "Trail clay",
+    "ground": "#d4c9c2",
+    "wall": "#eae2dc",
+    "shape": {
+      "nose": 0.9,
+      "roof": -0.4,
+      "tail": 0.5,
+      "hips": 0
+    },
+    "turn": 0.6,
+    "about": "Big goals fail on ordinary Tuesdays. Waymark works back from where you want to be in five years to what fits in this week, using the hours you really have.",
+    "look": [
+      [
+        "Three, six or ten hours",
+        "Pick the time you can give and the plan changes shape around it."
+      ],
+      [
+        "Free learning first",
+        "The steps point to material you can start without paying."
+      ],
+      [
+        "A sample plan",
+        "See a full plan before you type anything about yourself."
+      ]
+    ],
+    "note": "It plans the work. It does not promise the outcome."
   },
   {
+    "slug": "catalog-quality-lab",
     "name": "Catalog Quality Lab",
     "kind": "Data quality workbench",
     "line": "Profiles a messy catalog, flags every bad record and shows the receipt for each fix.",
-    "stack": "Python, data pipelines",
-    "image": "/projects/catalog.webp",
-    "live": "https://catalog-quality-lab.vercel.app"
+    "stack": [
+      "Python",
+      "Data pipelines"
+    ],
+    "image": "catalog",
+    "live": "https://catalog-quality-lab.vercel.app",
+    "paint": "#6d7236",
+    "paintName": "Ledger olive",
+    "ground": "#cdcfba",
+    "wall": "#e6e7d8",
+    "shape": {
+      "nose": -0.8,
+      "roof": 0.2,
+      "tail": -0.7,
+      "hips": 0.9
+    },
+    "turn": -0.95,
+    "about": "A report is only as good as the rows under it. This lab checks a catalog of 5,850 records across 15 fields, finds what is missing or wrong, and keeps a receipt for everything it changes.",
+    "look": [
+      [
+        "Every cell counted",
+        "79,583 of 87,750 cells are filled, which is 91 percent. The gaps are listed, not hidden."
+      ],
+      [
+        "A review queue",
+        "Records that need a person are set aside for one."
+      ],
+      [
+        "A clean file to take",
+        "The cleaned CSV has 5,849 rows and downloads from the page."
+      ]
+    ],
+    "note": "The figures describe the sample catalog on the site."
   },
   {
+    "slug": "signal-room",
     "name": "Signal Room",
     "kind": "Real-time audio",
     "line": "Tests a live audio path end to end, from microphone to listener, in the browser.",
-    "stack": "WebSocket, TypeScript",
-    "image": "/projects/signalroom.webp",
-    "live": "https://real-audio-streaming.vercel.app"
+    "stack": [
+      "WebSocket",
+      "TypeScript"
+    ],
+    "image": "signalroom",
+    "live": "https://real-audio-streaming.vercel.app",
+    "paint": "#22345c",
+    "paintName": "Midnight navy",
+    "ground": "#bfc5cf",
+    "wall": "#dbdfe6",
+    "shape": {
+      "nose": 0.2,
+      "roof": 0.5,
+      "tail": -0.9,
+      "hips": -0.5
+    },
+    "turn": 0.45,
+    "about": "When a live call sounds bad, it is hard to say which part is at fault. Signal Room sends your microphone to a server and back, and counts every piece that went out, returned or was dropped.",
+    "look": [
+      [
+        "Sent, returned, dropped",
+        "Three running counts show where the sound is being lost."
+      ],
+      [
+        "Nothing is stored",
+        "Audio passes through for the test and is not kept."
+      ],
+      [
+        "A report to attach",
+        "Download the session's numbers and add them to a bug report."
+      ]
+    ],
+    "note": "Needs a microphone. Headphones stop it from echoing."
   }
 ]
